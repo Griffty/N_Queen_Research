@@ -1,0 +1,27 @@
+The n-Queens Problem: Counting Solutions Through Symmetry
+
+1. The n-Queens Problem (about 0:30)
+
+2. The Puzzle and Its History (about 1:30)
+
+3. Queen Placements as Permutations (about 1:30)
+
+4. Detecting Diagonal Attacks (about 1:30)
+
+5. Backtracking and Pruning (about 2:00)
+
+6. Comparing the Searches (about 1:00)
+
+7. The Symmetry Group of the Board (about 1:30)
+
+8. Orbits and Stabilizers (about 2:00)
+
+9. The Orbit-Stabilizer Theorem (about 1:00)
+
+10. The Proof Using Cosets (about 3:00)
+
+11. The Eight-Queens Families (about 1:30)
+
+12. Results for Different n (about 2:00)
+
+13. What the Algebra Explains (about 1:00)
